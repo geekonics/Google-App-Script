@@ -23,3 +23,13 @@ function sendNews() {
     );
   }
 }
+
+for (var j = 1; j < subs.length; j++) {
+    MailApp.sendEmail(
+      subs[j][2],
+      "Today's News",
+      "Dear " + subs[j][1] + ",\n\nToday's News\n" + text
+    );
+  }
+}
+
